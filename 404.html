@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <!-- Legacy URL redirects. GitHub Pages has no server-side redirect rules,
+         so retired paths are mapped here, in the custom 404 page. -->
+    <script>
+        (function () {
+            var redirects = {
+                '/resources/menu.pdf': '/menu'
+            };
+
+            var path = window.location.pathname.toLowerCase().replace(/\/+$/, '');
+            var target = redirects[path];
+
+            if (target) {
+                window.location.replace(target + window.location.hash);
+            }
+        })();
+    </script>
+    <title>Page introuvable - Gradella</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta name="robots" content="noindex">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+<div class="container-fluid py-5 text-center">
+    <a href="index.html">
+        <img src="img/GRADELLA-icon-only.png" alt="Gradella logo" style="max-width: 120px;"/>
+    </a>
+    <h1 class="mt-5">Page introuvable</h1>
+    <p class="mb-5">Cette page n'existe pas ou a été déplacée.</p>
+    <a href="index.html" class="btn btn-primary mr-2"><i class="fa fa-home mr-2"></i> Acceuil</a>
+    <a href="menu.html" class="btn btn-primary"><i class="fa fa-list mr-2"></i> Menu</a>
+</div>
+</body>
+
+</html>
